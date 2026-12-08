@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Hub</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #121212; color: #fff; margin: 0; text-align: center; }
+    header { background: #1db954; padding: 20px; color: #000; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; max-width: 600px; margin: 0 auto 10px; font-size: 14px; font-weight: bold; }
+    #logoutBtn { display: none; background: #121212; color: #fff; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; }
+    .player-box, .playlist { background: #1e1e1e; margin: 20px auto; padding: 20px; max-width: 450px; border-radius: 8px; }
+    audio { width: 100%; margin-top: 10px; }
+    .song-item { padding: 12px; margin: 8px 0; background: #2a2a2a; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+    .song-item:hover { background: #1db954; color: #000; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="top-bar">
+      <span id="userGreeting"></span>
+      <button id="logoutBtn">Log Out</button>
+    </div>
+    <h1>Music Hub</h1>
+    <p>Stream the latest tracks and mixes</p>
+  </header>
+
+  <section class="player-box">
+    <h3 id="nowPlaying">Select a track to play</h3>
+    <audio id="audioPlayer" controls></audio>
+  </section>
+
+  <section class="playlist">
+    <h3>Playlist</h3>
+    <!-- Replace song1.mp3, song2.mp3 with your actual audio files -->
+    <div class="song-item" onclick="playTrack('Afrobeats Vibe', 'song1.mp3')">▶ 1. Afrobeats Vibe</div>
+    <div class="song-item" onclick="playTrack('Chill Night Mix', 'song2.mp3')">▶ 2. Chill Night Mix</div>
+    <div class="song-item" onclick="playTrack('Summer Energy', 'song3.mp3')">▶ 3. Summer Energy</div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
